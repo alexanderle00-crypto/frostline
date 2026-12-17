@@ -136,10 +136,10 @@
         <div class="hud" role="group" aria-label="Ammo">
           <div class="row"><span class="k">Ammo = your likes</span><span class="big" id="ammo">0</span></div>
           <div class="ticks" id="ticks" aria-hidden="true"></div>
-          <p class="note">Part 1 started with zero rounds. Every like on the latest episode is one bullet in Part 2.</p>
+          <p class="note">Your 27 likes on Part 1 became 27 rounds, and the squad fired every one in Part 2. Every like on Part 2 is one bullet in Part 3.</p>
         </div>
         <div class="hud cyan" role="group" aria-label="Soldiers on the wall">
-          <div class="row"><span class="k">Soldiers on the wall</span><span class="big" id="subs">3</span></div>
+          <div class="row"><span class="k">Soldiers on the wall</span><span class="big" id="subs">11</span></div>
           <div class="slots" id="slots" aria-hidden="true"></div>
           <p class="note">One subscriber, one soldier. The empty outlines are spots waiting for you.</p>
         </div>
@@ -151,21 +151,26 @@
     <div class="wrap">
       <h2 id="latest-h">Latest episode</h2>
       <div class="player">
-        <iframe src="https://www.youtube-nocookie.com/embed/2m_DTKDRbwg" title="FROSTLINE Part 1: We have zero ammo" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/62PewIJLWzU" title="FROSTLINE Part 2: Twenty-seven rounds" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
       </div>
       <div class="ep-meta">
-        <h3>Part 1: We have zero ammo</h3>
-        <p>The Hollows come out of the fog, the turret is empty, and something huge is standing up behind them. Then the bridge starts to move.</p>
+        <h3>Part 2: Twenty-seven rounds</h3>
+        <p>Your likes became ammo and your subs became soldiers. The turret empties into the horde, and then the giant steps onto the cracking bridge.</p>
       </div>
     </div>
   </section>
 
   <section id="call" aria-labelledby="call-h">
     <div class="wrap">
-      <h2 id="call-h">The first vote is in Part 2</h2>
+      <h2 id="call-h">Your call for Part 3</h2>
       <div class="hud call">
-        <p class="ask">Part 1 has no vote. Part 2 ends on the squad's first big choice.</p>
-        <p class="foot">Two options will show on screen. Comment the one you want, and the answer with the most comments is what happens in Part 3.</p>
+        <p class="ask">The giant is on the bridge. Comment one word on Part 2.</p>
+        <div class="opts">
+          <div class="opt a">Blow the bridge</div>
+          <span class="or">or</span>
+          <div class="opt b">Hold the wall</div>
+        </div>
+        <p class="foot">Comment BLOW or HOLD. The answer with the most comments is what happens in Part 3.</p>
       </div>
     </div>
   </section>
@@ -208,8 +213,9 @@
     <div class="wrap">
       <h2 id="log-h">Episodes</h2>
       <ol class="log">
-        <li class="live"><h3><a href="https://youtube.com/shorts/2m_DTKDRbwg">Part 1: We have zero ammo</a></h3><p>Zero rounds, a giant in the fog, and a crack across the bridge.</p></li>
-        <li><h3>Part 2</h3><p>Coming next. It ends on the first vote.</p></li>
+        <li><h3><a href="https://youtube.com/shorts/2m_DTKDRbwg">Part 1: We have zero ammo</a></h3><p>Zero rounds, a giant in the fog, and a crack across the bridge.</p></li>
+        <li class="live"><h3><a href="https://youtube.com/shorts/62PewIJLWzU">Part 2: Twenty-seven rounds</a></h3><p>27 rounds from your likes, 11 soldiers from your subs, and the first vote: blow the bridge or hold the wall.</p></li>
+        <li><h3>Part 3</h3><p>Coming next. You decide what happens.</p></li>
       </ol>
     </div>
   </section>
@@ -222,7 +228,7 @@
 
 <script>
   // Base numbers: update these with each episode
-  const BASE = { likes: 0, subs: 3, slots: 10 };
+  const BASE = { likes: 0, subs: 11, slots: 15 };
   document.getElementById('ammo').textContent = BASE.likes.toLocaleString('en-US');
   document.getElementById('subs').textContent = BASE.subs;
   document.getElementById('ticks').innerHTML = Array.from({ length: 30 }, (_, i) => `<i class="${i < BASE.likes ? 'on' : ''}"></i>`).join('');
