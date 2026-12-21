@@ -136,7 +136,7 @@
         <div class="hud" role="group" aria-label="Ammo">
           <div class="row"><span class="k">Ammo = your likes</span><span class="big" id="ammo">0</span></div>
           <div class="ticks" id="ticks" aria-hidden="true"></div>
-          <p class="note">Your likes became 27 rounds in Part 2 and 17 rounds in Part 3, and the squad fired every one. In Part 4 your 12 likes charged the railgun to 12 of 50. Every like on Part 4 is one bullet, and one railgun charge, in Part 5.</p>
+          <p class="note">Your likes became 27 rounds in Part 2 and 17 rounds in Part 3, and the squad fired every one. In Part 4 your 12 likes charged the railgun to 12 of 50. In Part 5 your 33 likes became 33 rounds and 33 of 50 charge. Every like on Part 5 is one bullet in Part 6.</p>
         </div>
         <div class="hud cyan" role="group" aria-label="Soldiers on the wall">
           <div class="row"><span class="k">Soldiers on the wall</span><span class="big" id="subs">19</span></div>
@@ -151,26 +151,26 @@
     <div class="wrap">
       <h2 id="latest-h">Latest episode</h2>
       <div class="player">
-        <iframe src="https://www.youtube-nocookie.com/embed/eavAZCmCjIU" title="FROSTLINE Part 4: The railgun" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <iframe src="https://www.youtube-nocookie.com/embed/hihJAAXQZ38" title="FROSTLINE Part 5: Full power" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
       </div>
       <div class="ep-meta">
-        <h3>Part 4: The railgun</h3>
-        <p>You voted to build a railgun. The engineers bolt it together, your 12 likes charge it to 12 of 50, and it lands a direct hit on the giant. It's still moving, and its eyes just turned red.</p>
+        <h3>Part 5: Full power</h3>
+        <p>You voted to fire again, with more power. The giant brings red-eyed minions, the turrets fire 33 rounds, and the railgun hits at 33 of 50. The giant falls back into the gorge, but the minions keep climbing.</p>
       </div>
     </div>
   </section>
 
   <section id="call" aria-labelledby="call-h">
     <div class="wrap">
-      <h2 id="call-h">Your call for Part 5</h2>
+      <h2 id="call-h">Your call for Part 6</h2>
       <div class="hud call">
-        <p class="ask">The railgun hit, but the giant is still coming and its eyes are red. Comment one word on Part 4.</p>
+        <p class="ask">The giant is down, but its minions keep climbing and the guns are empty. Comment one word on Part 5.</p>
         <div class="opts">
-          <div class="opt a">Fire again</div>
+          <div class="opt a">Build a wall</div>
           <span class="or">or</span>
-          <div class="opt b">Fall back</div>
+          <div class="opt b">More turrets</div>
         </div>
-        <p class="foot">Comment FIRE or BACK. The answer with the most comments is what happens in Part 5.</p>
+        <p class="foot">Comment WALL or TURRETS. The answer with the most comments is what happens in Part 6.</p>
       </div>
     </div>
   </section>
@@ -216,8 +216,9 @@
         <li><h3><a href="https://youtube.com/shorts/2m_DTKDRbwg">Part 1: We have zero ammo</a></h3><p>Zero rounds, a giant in the fog, and a crack across the bridge.</p></li>
         <li><h3><a href="https://youtube.com/shorts/62PewIJLWzU">Part 2: Twenty-seven rounds</a></h3><p>27 rounds from your likes, 11 soldiers from your subs, and the first vote: blow the bridge or hold the wall.</p></li>
         <li><h3><a href="https://youtube.com/shorts/WkZ1nPjfFvQ">Part 3: We blew the bridge</a></h3><p>You voted BLOW (2 to 1). 17 rounds, 19 soldiers, and a giant that won't stay down.</p></li>
-        <li class="live"><h3><a href="https://youtube.com/shorts/eavAZCmCjIU">Part 4: The railgun</a></h3><p>You voted RAILGUN. 12 of 50 charge from your likes, 22 soldiers, a direct hit, and red eyes.</p></li>
-        <li><h3>Part 5</h3><p>Coming next. Fire again or fall back: you decide.</p></li>
+        <li><h3><a href="https://youtube.com/shorts/eavAZCmCjIU">Part 4: The railgun</a></h3><p>You voted RAILGUN. 12 of 50 charge from your likes, 22 soldiers, a direct hit, and red eyes.</p></li>
+        <li class="live"><h3><a href="https://youtube.com/shorts/hihJAAXQZ38">Part 5: Full power</a></h3><p>You voted FIRE (3 to 0). 33 rounds, 33 of 50 charge, 31 soldiers, and the minions arrive.</p></li>
+        <li><h3>Part 6</h3><p>Coming next. Build a wall or more turrets: you decide.</p></li>
       </ol>
     </div>
   </section>
@@ -230,7 +231,7 @@
 
 <script>
   // Base numbers: update these with each episode
-  const BASE = { likes: 0, subs: 22, slots: 25 };
+  const BASE = { likes: 0, subs: 31, slots: 40 };
   document.getElementById('ammo').textContent = BASE.likes.toLocaleString('en-US');
   document.getElementById('subs').textContent = BASE.subs;
   document.getElementById('ticks').innerHTML = Array.from({ length: 30 }, (_, i) => `<i class="${i < BASE.likes ? 'on' : ''}"></i>`).join('');
